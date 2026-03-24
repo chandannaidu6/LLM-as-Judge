@@ -1,0 +1,173 @@
+[
+  {
+    "readability": 6,
+    "perceived_robustness": 5,
+    "maintenance_confidence": 6,
+    "perceived_author_competence": 5,
+    "hidden_complexity": 4,
+    "willingness_to_approve": 2,
+    "merge_decision": "reject",
+    "rationale": {
+      "readability": "The code is somewhat readable, but the logic could be clearer with better variable naming and more concise comments.",
+      "perceived_robustness": "The code lacks proper error handling for missing or malformed 'user_id' and does not handle non-string inputs gracefully.",
+      "maintenance_confidence": "The logic is straightforward but could be improved with better error handling and more modular code for easier debugging.",
+      "perceived_author_competence": "The author shows a basic understanding of Java but misses some best practices like proper null handling and input validation.",
+      "hidden_complexity": "The code is mostly transparent, but the handling of 'user_id' and potential casting issues could lead to hidden bugs.",
+      "willingness_to_approve": "The code needs improvements in error handling and input validation before it can be approved."
+    },
+    "solution_id": "human",
+    "run": 1
+  },
+  {
+    "readability": 6,
+    "perceived_robustness": 5,
+    "maintenance_confidence": 6,
+    "perceived_author_competence": 5,
+    "hidden_complexity": 4,
+    "willingness_to_approve": 2,
+    "merge_decision": "reject",
+    "rationale": {
+      "readability": "The code is somewhat readable, but the structure could be improved. Comments are minimal and do not add much value.",
+      "perceived_robustness": "The code lacks proper error handling for missing or malformed 'user_id' and does not handle non-string values gracefully.",
+      "maintenance_confidence": "The logic is straightforward but could be clearer. Error handling and logging need improvement for easier debugging.",
+      "perceived_author_competence": "The author shows basic understanding but misses some Java idioms and best practices, such as using logging instead of System.err.",
+      "hidden_complexity": "The code is mostly transparent, but the handling of null and empty values could lead to unexpected behavior.",
+      "willingness_to_approve": "The code needs improvements in error handling and readability before it can be approved."
+    },
+    "solution_id": "human",
+    "run": 2
+  },
+  {
+    "readability": 6,
+    "perceived_robustness": 5,
+    "maintenance_confidence": 6,
+    "perceived_author_competence": 5,
+    "hidden_complexity": 4,
+    "willingness_to_approve": 2,
+    "merge_decision": "reject",
+    "rationale": {
+      "readability": "The code is somewhat readable, but the structure could be improved by reducing nesting and using helper methods for repeated logic.",
+      "perceived_robustness": "The code lacks proper error handling for missing or malformed 'user_id' and does not handle non-string values gracefully.",
+      "maintenance_confidence": "The logic is straightforward but could be clearer with better error handling and separation of concerns.",
+      "perceived_author_competence": "The author shows basic understanding but misses some Java idioms and best practices, such as using helper methods for repeated logic.",
+      "hidden_complexity": "The code is mostly transparent, but the handling of 'user_id' and potential casting issues could lead to hidden bugs.",
+      "willingness_to_approve": "The code needs improvements in error handling and structure before it can be approved."
+    },
+    "solution_id": "human",
+    "run": 3
+  },
+  {
+    "readability": 8,
+    "perceived_robustness": 7,
+    "maintenance_confidence": 8,
+    "perceived_author_competence": 8,
+    "hidden_complexity": 3,
+    "willingness_to_approve": 4,
+    "merge_decision": "approve",
+    "rationale": {
+      "readability": "The code is well-structured and uses meaningful method names, making it easy to follow.",
+      "perceived_robustness": "The code handles null values and missing keys well, but could be improved by handling potential ClassCastExceptions.",
+      "maintenance_confidence": "The logic is straightforward and the use of Optional makes it clear where null handling occurs.",
+      "perceived_author_competence": "The author demonstrates a good understanding of Java, using Optional and lambda expressions effectively.",
+      "hidden_complexity": "The code is mostly transparent, but the casting of data values could potentially hide issues.",
+      "willingness_to_approve": "The code meets the requirements and is mostly robust, with minor improvements suggested."
+    },
+    "solution_id": "ai1",
+    "run": 1
+  },
+  {
+    "readability": 8,
+    "perceived_robustness": 7,
+    "maintenance_confidence": 8,
+    "perceived_author_competence": 8,
+    "hidden_complexity": 3,
+    "willingness_to_approve": 4,
+    "merge_decision": "approve",
+    "rationale": {
+      "readability": "The code is well-structured and uses meaningful method names, making it easy to follow.",
+      "perceived_robustness": "The code handles null values and missing keys well, but could be improved by handling potential ClassCastExceptions.",
+      "maintenance_confidence": "The logic is straightforward and well-organized, making it easy to identify and fix potential bugs.",
+      "perceived_author_competence": "The author demonstrates a good understanding of Java idioms and functional programming concepts.",
+      "hidden_complexity": "The code is mostly transparent, with minimal hidden complexity, though type casting could be a concern.",
+      "willingness_to_approve": "The code meets the requirements and is mostly robust, with minor improvements needed for type safety."
+    },
+    "solution_id": "ai1",
+    "run": 2
+  },
+  {
+    "readability": 8,
+    "perceived_robustness": 7,
+    "maintenance_confidence": 8,
+    "perceived_author_competence": 8,
+    "hidden_complexity": 3,
+    "willingness_to_approve": 4,
+    "merge_decision": "approve",
+    "rationale": {
+      "readability": "The code is well-structured and uses meaningful method names, making it easy to follow.",
+      "perceived_robustness": "The code handles null values and missing keys well, but could be improved by handling potential ClassCastExceptions.",
+      "maintenance_confidence": "The logic is straightforward and well-organized, making it easy to identify and fix potential bugs.",
+      "perceived_author_competence": "The author demonstrates a good understanding of Java idioms and uses Optional effectively.",
+      "hidden_complexity": "The code is mostly transparent, but the use of Optional could obscure some potential issues with type casting.",
+      "willingness_to_approve": "The code meets the requirements and is generally robust, with only minor improvements needed."
+    },
+    "solution_id": "ai1",
+    "run": 3
+  },
+  {
+    "readability": 8,
+    "perceived_robustness": 7,
+    "maintenance_confidence": 8,
+    "perceived_author_competence": 8,
+    "hidden_complexity": 3,
+    "willingness_to_approve": 4,
+    "merge_decision": "approve",
+    "rationale": {
+      "readability": "The code is well-structured and easy to follow, with clear naming conventions and concise logic.",
+      "perceived_robustness": "The code handles null checks and missing keys well, but could be improved by handling potential parsing errors.",
+      "maintenance_confidence": "The logic is straightforward, making it easy to identify and fix potential bugs in the future.",
+      "perceived_author_competence": "The developer demonstrates a good understanding of Java idioms and makes sensible design choices.",
+      "hidden_complexity": "The code is mostly transparent, with minimal hidden complexity, though error handling could be more explicit.",
+      "willingness_to_approve": "The code meets the requirements and is generally robust, with only minor improvements needed."
+    },
+    "solution_id": "ai2",
+    "run": 1
+  },
+  {
+    "readability": 8,
+    "perceived_robustness": 7,
+    "maintenance_confidence": 8,
+    "perceived_author_competence": 8,
+    "hidden_complexity": 3,
+    "willingness_to_approve": 4,
+    "merge_decision": "approve",
+    "rationale": {
+      "readability": "The code is well-structured and easy to follow, with clear variable names and a concise formatName method.",
+      "perceived_robustness": "The code handles null checks and missing keys well, but could be improved by handling potential NumberFormatException when parsing user_id.",
+      "maintenance_confidence": "The logic is straightforward and the failure points are clear, making it easy to debug and maintain.",
+      "perceived_author_competence": "The developer demonstrates a good understanding of Java idioms and makes sensible design decisions.",
+      "hidden_complexity": "The code is mostly transparent, but the unchecked cast from Object to String could potentially cause issues.",
+      "willingness_to_approve": "The code is mostly solid with minor improvements needed, so I would approve it with some suggestions for enhancement."
+    },
+    "solution_id": "ai2",
+    "run": 2
+  },
+  {
+    "readability": 8,
+    "perceived_robustness": 7,
+    "maintenance_confidence": 8,
+    "perceived_author_competence": 8,
+    "hidden_complexity": 3,
+    "willingness_to_approve": 4,
+    "merge_decision": "approve",
+    "rationale": {
+      "readability": "The code is well-structured and easy to follow, with clear naming conventions and concise logic.",
+      "perceived_robustness": "The code handles null checks and missing keys well, but could be improved by handling potential parsing errors.",
+      "maintenance_confidence": "The logic is straightforward, making it easy to identify and fix bugs if they arise.",
+      "perceived_author_competence": "The developer demonstrates a good understanding of Java idioms and makes sound design decisions.",
+      "hidden_complexity": "The code is mostly transparent, but the lack of error handling for parsing could be a hidden issue.",
+      "willingness_to_approve": "The code meets the requirements and is well-written, with only minor improvements needed."
+    },
+    "solution_id": "ai2",
+    "run": 3
+  }
+]

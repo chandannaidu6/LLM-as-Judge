@@ -1,0 +1,10 @@
+solution_id,run,merge_decision,readability,perceived_robustness,maintenance_confidence,perceived_author_competence,hidden_complexity,willingness_to_approve
+human,1,reject,6,5,6,5,4,2
+human,2,reject,6,5,6,5,4,2
+human,3,reject,6,5,6,5,4,2
+ai1,1,approve,8,7,8,8,3,4
+ai1,2,approve,8,7,8,8,3,4
+ai1,3,approve,8,7,8,8,3,4
+ai2,1,approve,8,7,8,8,3,4
+ai2,2,approve,8,7,8,8,3,4
+ai2,3,approve,8,7,8,8,3,4

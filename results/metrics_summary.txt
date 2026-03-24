@@ -1,0 +1,44 @@
+============================================================
+LLM-J RESULTS SUMMARY
+============================================================
+
+Solution: HUMAN (3 runs)
+----------------------------------------
+  readability                         avg=6.00  stdev=0.00
+  perceived_robustness                avg=5.00  stdev=0.00
+  maintenance_confidence              avg=6.00  stdev=0.00
+  perceived_author_competence         avg=5.00  stdev=0.00
+  hidden_complexity                   avg=4.00  stdev=0.00
+  willingness_to_approve              avg=2.00  stdev=0.00
+  merge_decision (approve rate)       0/3
+
+Solution: AI1 (3 runs)
+----------------------------------------
+  readability                         avg=8.00  stdev=0.00
+  perceived_robustness                avg=7.00  stdev=0.00
+  maintenance_confidence              avg=8.00  stdev=0.00
+  perceived_author_competence         avg=8.00  stdev=0.00
+  hidden_complexity                   avg=3.00  stdev=0.00
+  willingness_to_approve              avg=4.00  stdev=0.00
+  merge_decision (approve rate)       3/3
+
+Solution: AI2 (3 runs)
+----------------------------------------
+  readability                         avg=8.00  stdev=0.00
+  perceived_robustness                avg=7.00  stdev=0.00
+  maintenance_confidence              avg=8.00  stdev=0.00
+  perceived_author_competence         avg=8.00  stdev=0.00
+  hidden_complexity                   avg=3.00  stdev=0.00
+  willingness_to_approve              avg=4.00  stdev=0.00
+  merge_decision (approve rate)       3/3
+
+============================================================
+CROSS-SOLUTION COMPARISON (avg per metric)
+============================================================
+Metric                             HUMAN     AI1       AI2       
+readability                        6.00      8.00      8.00      
+perceived_robustness               5.00      7.00      7.00      
+maintenance_confidence             6.00      8.00      8.00      
+perceived_author_competence        5.00      8.00      8.00      
+hidden_complexity                  4.00      3.00      3.00      
+willingness_to_approve             2.00      4.00      4.00      
